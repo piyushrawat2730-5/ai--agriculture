@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agriculture Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+           <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/2909/2909764.png" alt="Logo">
+    <h1>AI Agriculture Institute</h1>
+</div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#materials">Free Material</a></li>
+
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>AI Agriculture Institute</h1>
+                <p>Excellence in Agricultural Education & Competitive Exams</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Teachers Section -->
+    <section id="teachers" class="teachers">
+        <div class="container">
+            <h2>Our Teachers</h2>
+            <div class="teacher-cards">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Teacher 1">
+                    <h3>PRADEEP RAWAT</h3>
+                    <p> BIO and chemistry 7+ years experience in ICAR coaching.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300&h=300&fit=crop&crop=face" alt="Teacher 2">
+                    <h3>Mr.MANOJ DHAKAD</h3>
+                    <p>math and physics Expert 10+ years in competitive exam training.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="Teacher 3">
+                    <h3>Prof. harsh </h3>
+                    <p>PhD in agronomy, expert in exam preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results">
+        <div class="container">
+            <h2>Our Results</h2>
+            <div class="filters">
+                <select id="filter-type">
+                    <option value="all">All</option>
+                    <option value="agriculture">Agriculture</option>
+                    <option value="12th">12th</option>
+                </select>
+                <select id="filter-year">
+                    <option value="all">All Years</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                </select>
+            </div>
+            <div class="carousel">
+                <button class="prev-btn">&lt;</button>
+                <div class="carousel-track" id="carousel-track">
+                    <!-- Cards will be dynamically inserted here -->
+                </div>
+                <button class="next-btn">&gt;</button>
+            </div>
+        </div>
+    </section>
+    <section id="courses" class="courses">
+    <div class="container">
+        <h2>Our Courses</h2>
+
+        <div class="course-grid">
+            <div class="course-card">
+                <h3>MP PAT</h3>
+                <p>MP Pre Agriculture Test preparation</p>
+                <p><strong>Medium:</strong> Hindi & English</p>
+                <p><strong>Mode:</strong> Offline</p>
+                <button class="enroll-btn" onclick="openEnrollPopup()">Enroll Now</button>
+
+            </div>
+
+            <div class="course-card">
+                <h3>CUET-ICAR</h3>
+                <p>ICAR UG Entrance Exam</p>
+                <p><strong>Medium:</strong> Hindi & English</p>
+                <p><strong>Mode:</strong> Offline</p>
+
+                <button class="enroll-btn" onclick="openEnrollPopup()">Enroll Now</button>
+
+            </div>
+
+            <div class="course-card">
+                <h3>Class 11th Agriculture (MP Board)</h3>
+                <p>Foundation + Board preparation</p>
+                <p><strong>Medium:</strong> Hindi</p>
+                <p><strong>Mode:</strong> Offline</p>
+                <button class="enroll-btn" onclick="openEnrollPopup()">Enroll Now</button>
+
+            </div>
+
+            <div class="course-card">
+                <h3>Class 12th Agriculture (MP Board)</h3>
+                <p>Board + Competitive foundation</p>
+                <p><strong>Medium:</strong> Hindi</p>
+                <p><strong>Mode:</strong> Offline</p>
+                <button class="enroll-btn" onclick="openEnrollPopup()">Enroll Now</button>
+
+            </div>
+        </div>
+
+        <p class="note">📌 All classes are currently <strong>OFFLINE</strong> only</p>
+    </div>
+    
+
+</section>
+<section id="materials" class="materials">
+    <div class="container">
+        <h2>Free Class Material</h2>
+        <p>We provide <strong>FREE study material</strong> for our students</p>
+
+        <div class="material-box">
+            <ul>
+                <li>Handwritten Notes</li>
+                <li>MCQ Practice Sheets</li>
+                <li>Previous Year Questions</li>
+                <li>Chapter-wise PDFs</li>
+                <li>Weekly Practice Tests</li>
+            </ul>
+        </div>
+
+        <p class="note">📢 Online material section coming soon</p>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Address:</strong> 123 Green Valley Road, Agriculture City, India</p>
+                <p><strong>Phone:</strong> +91-9876543210</p>
+                <p><strong>Email:</strong> info@aiagricultureinstitute.com</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+</form>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <footer class="footer">
+    <h3>AI Agriculture Institute</h3>
+
+    <div class="social-icons">
+        <a href="https://instagram.com" target="_blank">📸 Instagram</a>
+        <a href="https://t.me" target="_blank">📢 Telegram</a>
+        <a href="https://youtube.com" target="_blank">▶️ YouTube</a>
+    </div>
+
+    <p>© 2026 AI Agriculture Institute | All Rights Reserved</p>
+</footer>
+<div id="enrollPopup" class="enroll-popup">
+    <div class="enroll-box">
+        <h3>Select Course</h3>
+
+        <select id="courseSelect">
+            <option value="">-- Select Course --</option>
+            <option value="MP PAT">MP PAT</option>
+            <option value="CUET-ICAR">CUET-ICAR</option>
+            <option value="Class 11th Agriculture (MP Board)">Class 11th Agriculture</option>
+            <option value="Class 12th Agriculture (MP Board)">Class 12th Agriculture</option>
+        </select>
+
+        <div class="popup-buttons">
+            <button onclick="sendEnroll()">Proceed</button>
+            <button class="close-btn" onclick="closeEnrollPopup()">Cancel</button>
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
